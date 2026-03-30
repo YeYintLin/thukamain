@@ -1,0 +1,56 @@
+0601:                 <input
+0602:                   type="file"
+0603:                   accept="application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+0604:                   onChange={e => setKnowledgeFile(e.target.files?.[0] || null)}
+0605:                 />
+0606:                 <div className="knowledge-hint">PDF or DOCX, max 25MB.</div>
+0607:               </div>
+0608: 
+0609:               {knowledgeError && <div className="knowledge-error">{knowledgeError}</div>}
+0610: 
+0611:               <button
+0612:                 className="knowledge-submit-btn"
+0613:                 onClick={handleKnowledgeSubmit}
+0614:                 disabled={knowledgeSaving}
+0615:               >
+0616:                 {knowledgeSaving
+0617:                   ? "Saving..."
+0618:                   : knowledgeEditingId
+0619:                     ? "Save Changes"
+0620:                     : "Add Knowledge"}
+0621:               </button>
+0622:               {knowledgeEditingId && (
+0623:                 <button
+0624:                   className="knowledge-cancel-btn"
+0625:                   onClick={cancelEditKnowledge}
+0626:                   disabled={knowledgeSaving}
+0627:                 >
+0628:                   Cancel Edit
+0629:                 </button>
+0630:               )}
+0631:             </div>
+0632: 
+0633:             <div className="knowledge-list">
+0634:               <div className="knowledge-list-title">Uploaded Items</div>
+0635:               {knowledgeItems.length === 0 && <div className="knowledge-empty">No items yet</div>}
+0636:               {knowledgeItems.map(item => (
+0637:                 <div className="knowledge-item" key={item._id || item.id}>
+0638:                   <div className="knowledge-item-title">{item.grade} / {item.subject}</div>
+0639:                   {item.chapter && <div className="knowledge-item-chapter">Chapter: {item.chapter}</div>}
+0640:                   {item.text && <div className="knowledge-item-text">Text: {item.text.slice(0, 120)}{item.text.length > 120 ? "..." : ""}</div>}
+0641:                   {item.fileName && <div className="knowledge-item-file">PDF: {item.fileName}</div>}
+0642:                   <div className="knowledge-item-actions">
+0643:                     <button onClick={() => startEditKnowledge(item)}>Edit</button>
+0644:                     <button onClick={() => deleteKnowledge(item._id || item.id)}>Delete</button>
+0645:                   </div>
+0646:                 </div>
+0647:               ))}
+0648:             </div>
+0649:           </div>
+0650:         </div>
+0651:       )}
+0652:     </>
+0653:   );
+0654: }
+0655: 
+0656: export default App;

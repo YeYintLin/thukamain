@@ -1,0 +1,200 @@
+0401:             <h2>သုခမိန်ကြီး</h2>
+0402: 
+0403:             {/* Reselect button */}
+0404:             {started && !showSelector && (
+0405:               <button
+0406:                 className="reselect-btn"
+0407:                 onClick={() => setShowSelector(true)}
+0408:                 title="Change Grade / Subject"
+0409:               >
+0410:                 <FaGear />
+0411:               </button>
+0412:             )}
+0413: 
+0414:             {/* History button */}
+0415:             <button
+0416:               className="history-btn"
+0417:               onClick={() => setShowHistory(prev => !prev)}
+0418:               title="Search History"
+0419:             >
+0420:               <FaHistory />
+0421:             </button>
+0422: 
+0423:             {/* Knowledge button */}
+0424:             <button
+0425:               className="knowledge-btn"
+0426:               onClick={() => { setShowKnowledgeModal(true); }}
+0427:               title="Knowledge"
+0428:             >
+0429:               K
+0430:             </button>
+0431: 
+0432:             {showHistory && (
+0433:               <SearchHistorySidebar
+0434:                 messages={messages}
+0435:                 onSelect={query => {
+0436:                   setInput(query.text);
+0437:                   setShowHistory(false);
+0438:                 }}
+0439:               />
+0440:             )}
+0441: 
+0442:             {/* Selector panel */}
+0443:             {showSelector && (
+0444:               <div className="select-box">
+0445:                 <select
+0446:                   value={grade}
+0447:                   onChange={e => { setGrade(e.target.value); setSubject(""); }}
+0448:                 >
+0449:                   <option value="">Select Grade</option>
+0450:                   <option value="gradekg">Kindergarten</option>
+0451:                   <option value="grade1"> Grade 1</option>
+0452:                   <option value="grade2">Grade 2</option>
+0453:                   <option value="grade3">Grade 3</option>
+0454:                   <option value="grade4">Grade 4</option>
+0455:                   <option value="grade5">Grade 5</option>
+0456:                 </select>
+0457: 
+0458:                 <select
+0459:                   value={subject}
+0460:                   onChange={e => setSubject(e.target.value)}
+0461:                   disabled={!grade}
+0462:                 >
+0463:                   <option value="">Select Subject</option>
+0464:                   {grade && gradeSubjects[grade].map(sub => (
+0465:                     <option key={sub.value} value={sub.value}>{sub.label}</option>
+0466:                   ))}
+0467:                 </select>
+0468: 
+0469:                 <button
+0470:                   className="start-btn"
+0471:                   disabled={!canStart}
+0472:                   onClick={() => { setStarted(true); setShowSelector(false); setMessages([]); }}
+0473:                 >
+0474:                   <FaArrowAltCircleLeft className="hover-icon" />
+0475:                 </button>
+0476:               </div>
+0477:             )}
+0478: 
+0479:             {/* Chat Area */}
+0480:             <div className="chat-box">
+0481:               {!started && <div className="system-msg">Select Grade & Subject to Start</div>}
+0482: 
+0483:               {messages.map((m, i) => (
+0484:                 <div key={i} className={`message ${m.role}`}>
+0485:                   <p>{m.text}</p>
+0486:                   <small>{new Date(m.time).toLocaleTimeString()}</small>
+0487: 
+0488:                   {m.videos && m.videos.length > 0 && m.videos.map(video => (
+0489:                     <div key={video.video_id} className="video-link">
+0490:                       <a href={video.embed_url} target="_blank" rel="noreferrer">?? {video.title_en}</a>
+0491:                     </div>
+0492: 
+0493:                   ))}
+0494:                 </div>
+0495:               ))}
+0496: 
+0497:               {isTyping && (
+0498:                 <div className="message ai">
+0499:                   <div className="typing-spinner" aria-live="polite">
+0500:                     <span />
+0501:                     <span />
+0502:                     <span />
+0503:                   </div>
+0504:                 </div>
+0505:               )}
+0506: 
+0507:               <div ref={chatEndRef} />
+0508:             </div>
+0509: 
+0510:             {/* Input Area */}
+0511:             <div className="input-area">
+0512:               <textarea
+0513:                 ref={textareaRef}
+0514:                 value={input}
+0515:                 disabled={!canChat}
+0516:                 onChange={e => setInput(e.target.value)}
+0517:                 onKeyDown={e => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); sendMessage(); } }}
+0518:                 placeholder={canChat ? "Ask about lessons..." : "Select grade & subject first"}
+0519:                 className="chat-input"
+0520:                 rows={1}
+0521:               />
+0522:               <button
+0523:                 className="send-btn"
+0524:                 onClick={sendMessage}
+0525:                 disabled={!input.trim() || !canChat || isTyping}
+0526:               >
+0527:                 <LiaTelegramPlane />
+0528:               </button>
+0529:             </div>
+0530:           </div>
+0531:         </div>
+0532:       </div>
+0533: 
+0534:       {/* Knowledge Modal */}
+0535:       {showKnowledgeModal && (
+0536:         <div className="knowledge-modal-overlay" onClick={() => setShowKnowledgeModal(false)}>
+0537:           <div className="knowledge-modal" onClick={e => e.stopPropagation()}>
+0538:             <div className="knowledge-modal-header">
+0539:               <div>Knowledge Center (Demo)</div>
+0540:               <button
+0541:                 className="knowledge-close-btn"
+0542:                 onClick={() => setShowKnowledgeModal(false)}
+0543:               >
+0544:                 <RxCross2 />
+0545:               </button>
+0546:             </div>
+0547: 
+0548:             <div className="knowledge-form">
+0549:               <div className="knowledge-field">
+0550:                 <label>Grade</label>
+0551:                 <select
+0552:                   value={knowledgeGrade}
+0553:                   onChange={e => { setKnowledgeGrade(e.target.value); setKnowledgeSubject(""); }}
+0554:                 >
+0555:                   <option value="">Select Grade</option>
+0556:                   <option value="gradekg">Kindergarten</option>
+0557:                   <option value="grade1">Grade 1</option>
+0558:                   <option value="grade2">Grade 2</option>
+0559:                   <option value="grade3">Grade 3</option>
+0560:                   <option value="grade4">Grade 4</option>
+0561:                   <option value="grade5">Grade 5</option>
+0562:                 </select>
+0563:               </div>
+0564: 
+0565:               <div className="knowledge-field">
+0566:                 <label>Subject</label>
+0567:                 <select
+0568:                   value={knowledgeSubject}
+0569:                   onChange={e => setKnowledgeSubject(e.target.value)}
+0570:                   disabled={!knowledgeGrade}
+0571:                 >
+0572:                   <option value="">Select Subject</option>
+0573:                   {knowledgeGrade && gradeSubjects[knowledgeGrade].map(sub => (
+0574:                     <option key={sub.value} value={sub.value}>{sub.label}</option>
+0575:                   ))}
+0576:                 </select>
+0577:               </div>
+0578: 
+0579:               <div className="knowledge-field">
+0580:                 <label>Chapter</label>
+0581:                 <input
+0582:                   type="text"
+0583:                   value={knowledgeChapter}
+0584:                   onChange={e => setKnowledgeChapter(e.target.value)}
+0585:                   placeholder="e.g., 1 or lesson title"
+0586:                 />
+0587:               </div>
+0588: 
+0589:               <div className="knowledge-field">
+0590:                 <label>Notes</label>
+0591:                 <textarea
+0592:                   value={knowledgeText}
+0593:                   onChange={e => setKnowledgeText(e.target.value)}
+0594:                   placeholder="Paste or type lesson notes..."
+0595:                   rows={4}
+0596:                 />
+0597:               </div>
+0598: 
+0599:               <div className="knowledge-field">
+0600:                 <label>Attach File</label>

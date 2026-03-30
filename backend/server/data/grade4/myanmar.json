@@ -1,0 +1,667 @@
+{
+  "book": {
+    "title_en": "Myanmar Reader (Grade 4)",
+    "title_my": "စတုတ္ထတန်း မြန်မာဖတ်စာ",
+    "grade": 4,
+    "languages": ["my"]
+  },
+  "intro": [
+    {
+      "page": 1,
+      "title_en": "Book Cover",
+      "title_my": "စာအုပ်မျက်နှာဖုံး",
+      "description_en": "This is the front cover of the Grade 4 Myanmar Reader textbook.",
+      "description_my": "မြန်မာစာပေနဲ့ ယဉ်ကျေးမှုကို လေ့လာနိုင်မယ့် စတုတ္ထတန်း မြန်မာဖတ်စာအုပ် မျက်နှာဖုံးဖြစ်သည်။"
+    }
+  ],
+  "table_of_contents": [
+    {
+      "lesson_id": 1,
+      "title_en": "The Star and the Moon",
+      "title_my": "ကြယ်နှင့်လ",
+      "page": 1,
+      "videos": [
+        {
+          "video_id": 1,
+          "title_en": "The Star and the Moon",
+          "embed_url": "https://www.youtube.com/watch?v=COC2Ox-GiZE&list=PLnYHM09EZqGZfDnKPW7Cq-VQB94DPr81-",
+          "duration": "00:03:28"
+        }
+      ],
+      "about": {
+        "description_en": "A beautiful poem about the night sky.",
+        "description_my": "ညကောင်းကင်ယံအလှကို ဖွဲ့ဆိုထားတဲ့ ကဗျာလေးကို ရွတ်ဆိုခံစားကြမယ်။"
+      }
+    },
+    {
+      "lesson_id": 2,
+      "title_en": "Drawing Pictures with Words",
+      "title_my": "စကားလုံးတွေသုံးကာ ရုပ်ပုံဆွဲပါ",
+      "page": 2,
+      "videos": [
+        {
+          "video_id": 1,
+          "title_en": "Drawing Pictures with Words",
+          "embed_url": "https://www.youtube.com/watch?v=ReBqZO6Syo4&list=PLnYHM09EZqGZfDnKPW7Cq-VQB94DPr81-&index=2",
+          "duration": "00:04:06"
+        }
+      ],
+      "about": {
+        "description_en": "Use your imagination to draw pictures based on words.",
+        "description_my": "စကားလုံးလေးတွေကို အသုံးပြုပြီး စိတ်ကူးရှိသလို ရုပ်ပုံလေးတွေ ဆွဲကြည့်ကြမယ်။"
+      }
+    },
+    {
+      "lesson_id": 3,
+      "title_en": "Goodwill (Story)",
+      "title_my": "စေတနာ",
+      "page": 4,
+      "videos": [
+        {
+          "video_id": 1,
+          "title_en": "Goodwill (Story)",
+          "embed_url": "https://www.youtube.com/watch?v=saFqDl9g3aU&list=PLnYHM09EZqGZfDnKPW7Cq-VQB94DPr81-&index=3",
+          "duration": "00:04:25"
+        }
+      ],
+      "about": {
+        "description_en": "A story teaching the value of kindness and good intentions.",
+        "description_my": "စေတနာထားခြင်းရဲ့ တန်ဖိုးကို ဖော်ပြထားတဲ့ ပုံပြင်လေးတစ်ပုဒ် ဖြစ်ပါတယ်။"
+      }
+    },
+    {
+      "lesson_id": 4,
+      "title_en": "The Word Tree",
+      "title_my": "စကားလုံးသစ်ပင်",
+      "page": 8,
+      "videos": [
+        {
+          "video_id": 1,
+          "title_en": "The Word Tree",
+          "embed_url": "https://www.youtube.com/watch?v=y4OtTeMwg_A&list=PLnYHM09EZqGZfDnKPW7Cq-VQB94DPr81-&index=4&t=11s",
+          "duration": "00:03:42"
+        }
+      ],
+      "about": {
+        "description_en": "Expand your vocabulary with the word tree activity.",
+        "description_my": "ဝေါဟာရ စကားလုံးသစ်တွေကို စကားလုံးသစ်ပင်လေးကနေတဆင့် လေ့လာကြမယ်။"
+      }
+    },
+    {
+      "lesson_id": 5,
+      "title_en": "Salt",
+      "title_my": "ဆား",
+      "page": 11,
+      "videos": [
+        {
+          "video_id": 1,
+          "title_en": "Salt",
+          "embed_url": "https://www.youtube.com/watch?v=AGVKTLoPvcc&list=PLnYHM09EZqGZfDnKPW7Cq-VQB94DPr81-&index=5",
+          "duration": "00:06:15"
+        }
+      ],
+      "about": {
+        "description_en": "Learn about salt, how it's made, and its uses.",
+        "description_my": "နေ့စဉ်စားသုံးနေတဲ့ ဆားကို ဘယ်လိုရရှိသလဲ၊ ဘာအတွက်သုံးသလဲဆိုတာ ဗဟုသုတရယူမယ်။"
+      }
+    },
+    {
+      "lesson_id": 6,
+      "title_en": "Review Lesson 1",
+      "title_my": "ပြန်လှန်သင်ကြားခြင်း (၁)",
+      "page": 15,
+      "videos": [
+        {
+          "video_id": 1,
+          "title_en": "Review Lesson 1",
+          "embed_url": "https://www.youtube.com/watch?v=FXai5CJxhDc&list=PLnYHM09EZqGZfDnKPW7Cq-VQB94DPr81-&index=6",
+          "duration": "00:06:15"
+        }
+      ],
+      "about": {
+        "description_en": "Review previous lessons.",
+        "description_my": "အတိတ်သင်ခန်းစာတွေကို ပြန်လည်လေ့ကျင့်မယ်။"
+      }
+    },
+    {
+      "lesson_id": 7,
+      "title_en": "The Bee and the Carpenter Bee",
+      "title_my": "ပျားနှင့်ပိတုန်း",
+      "page": 17,
+      "videos": [
+        {
+          "video_id": 1,
+          "title_en": "The Bee and the Carpenter Bee",
+          "embed_url": "https://www.youtube.com/watch?v=7P9cZnYCD2k&list=PLnYHM09EZqGZfDnKPW7Cq-VQB94DPr81-&index=7",
+          "duration": "00:03:51"
+        }
+      ],
+      "about": {
+        "description_en": "A poem about bees and carpenter bees collecting nectar.",
+        "description_my": "ပန်းဝတ်ရည်စုပ်ယူကြတဲ့ ပျားနဲ့ ပိတုန်းလေးတွေအကြောင်း ကဗျာလေးပါ။"
+      }
+    },
+    {
+      "lesson_id": 8,
+      "title_en": "Seeking Knowledge in the Library",
+      "title_my": "ဗဟုသုတရှာကြမယ် စာကြည့်တိုက်မှာကွယ်",
+      "page": 18,
+      "videos": [
+        {
+          "video_id": 1,
+          "title_en": "Seeking Knowledge in the Library",
+          "embed_url": "https://www.youtube.com/watch?v=D4l9aCJKcVc&list=PLnYHM09EZqGZfDnKPW7Cq-VQB94DPr81-&index=8",
+          "duration": "00:05:05"
+        }
+      ],
+      "about": {
+        "description_en": "Learn the importance of reading and libraries.",
+        "description_my": "စာကြည့်တိုက်မှာ စာဖတ်ပြီး ဗဟုသုတရှာဖွေခြင်းရဲ့ အကျိုးကျေးဇူးကို လေ့လာမယ်။"
+      }
+    },
+    {
+      "lesson_id": 9,
+      "title_en": "Two Little Pots",
+      "title_my": "အိုးကလေးနှစ်လုံး",
+      "page": 23,
+      "videos": [
+        {
+          "video_id": 1,
+          "title_en": "Two Little Pots",
+          "embed_url": "https://www.youtube.com/watch?v=fy_kV0jFTNs&list=PLnYHM09EZqGZfDnKPW7Cq-VQB94DPr81-&index=9",
+          "duration": "00:03:38"
+        }
+      ],
+      "about": {
+        "description_en": "A story about two pots with a moral lesson.",
+        "description_my": "အိုးကလေးနှစ်လုံးရဲ့ စိတ်ဝင်စားစရာ ပုံပြင်လေးကို ဖတ်ရှုပြီး သင်ခန်းစာယူကြမယ်။"
+      }
+    },
+    {
+      "lesson_id": 10,
+      "title_en": "Thinking and Writing from Photos",
+      "title_my": "ဓာတ်ပုံကြည့်ပြီး တွေးကြ ရေးကြမယ်",
+      "page": 27,
+      "videos": [
+        {
+          "video_id": 1,
+          "title_en": "Thinking and Writing from Photos",
+          "embed_url": "https://www.youtube.com/watch?v=UGa3sUKfQZo&list=PLnYHM09EZqGZfDnKPW7Cq-VQB94DPr81-&index=10",
+          "duration": "00:03:51"
+        }
+      ],
+      "about": {
+        "description_en": "Creative writing practice using photographs.",
+        "description_my": "ဓာတ်ပုံလေးတွေကို ကြည့်ပြီး ကိုယ်ပိုင်အတွေးနဲ့ စာရေးသား လေ့ကျင့်ကြမယ်။"
+      }
+    },
+    {
+      "lesson_id": 11,
+      "title_en": "Great Actor U Po Sein",
+      "title_my": "ဇာတ်မင်းသားကြီး ဦးဘိုးစိန်",
+      "page": 30,
+      "videos": [
+        {
+          "video_id": 1,
+          "title_en": "Great Actor U Po Sein",
+          "embed_url": "https://www.youtube.com/watch?v=nbBe8MMDWbo&list=PLnYHM09EZqGZfDnKPW7Cq-VQB94DPr81-&index=11",
+          "duration": "00:05:23"
+        }
+      ],
+      "about": {
+        "description_en": "The life of the great Myanmar actor U Po Sein.",
+        "description_my": "မြန်မာ့ထင်ရှားတဲ့ဇာတ်မင်းသားကြီး ဦးဘိုးစိန်အကြောင်း လေ့လာမယ်။"
+      }
+    },
+    {
+      "lesson_id": 12,
+      "title_en": "Aung San the Martyr",
+      "title_my": "အောင်ဆန်းဇာနည်",
+      "page": 33,
+      "videos": [
+        {
+          "video_id": 1,
+          "title_en": "Aung San the Martyr",
+          "embed_url": "https://www.youtube.com/watch?v=10zzjquBFto&list=PLnYHM09EZqGZfDnKPW7Cq-VQB94DPr81-&index=12",
+          "duration": "00:04:38"
+        }
+      ],
+      "about": {
+        "description_en": "A poem honoring General Aung San.",
+        "description_my": "ဗိုလ်ချုပ်အောင်ဆန်းကို ဂုဏ်ပြုတဲ့ ကဗျာလေး။"
+      }
+    },
+    {
+      "lesson_id": 13,
+      "title_en": "Vocabulary Games",
+      "title_my": "ဝေါဟာရကြွယ်ကြွယ်ကစားမယ်",
+      "page": 37,
+      "videos": [
+        {
+          "video_id": 1,
+          "title_en": "Vocabulary Games",
+          "embed_url": "https://www.youtube.com/watch?v=V-IcdZobcno&list=PLnYHM09EZqGZfDnKPW7Cq-VQB94DPr81-&index=13",
+          "duration": "00:04:13"
+        }
+      ],
+      "about": {
+        "description_en": "Fun word games to improve vocabulary.",
+        "description_my": "စကားလုံးကစားနည်းတွေနဲ့ ဝေါဟာရ တိုးတက်စေမယ်။"
+      }
+    },
+    {
+      "lesson_id": 14,
+      "title_en": "Bagan",
+      "title_my": "ပုဂံ",
+      "page": 40,
+      "videos": [
+        {
+          "video_id": 1,
+          "title_en": "Bagan",
+          "embed_url": "https://www.youtube.com/watch?v=V4Z1nNEvb-0&list=PLnYHM09EZqGZfDnKPW7Cq-VQB94DPr81-&index=14",
+          "duration": "00:06:35"
+        }
+      ],
+      "about": {
+        "description_en": "Learn about the ancient city of Bagan.",
+        "description_my": "ရှေးဟောင်းမြို့ကြီး ပုဂံအကြောင်း လေ့လာမယ်။"
+      }
+    },
+    {
+      "lesson_id": 15,
+      "title_en": "Expanding Sentences",
+      "title_my": "ဝါကျတွေချဲ့ထွင်ကြည့်ကြမယ်",
+      "page": 42,
+      "videos": [
+        {
+          "video_id": 1,
+          "title_en": "Expanding Sentences",
+          "embed_url": "https://www.youtube.com/watch?v=DgdoG1Mblsw&list=PLnYHM09EZqGZfDnKPW7Cq-VQB94DPr81-&index=15",
+          "duration": "00:02:45"
+        }
+      ],
+      "about": {
+        "description_en": "Practice expanding short sentences to make them more detailed.",
+        "description_my": "ဝါကျတိုလေးတွေကို အဓိပ္ပာယ်ပြည့်စုံတဲ့ ဝါကျရှည်တွေဖြစ်အောင် ချဲ့ထွင်ရေးသားမယ်။"
+      }
+    },
+    {
+      "lesson_id": 16,
+      "title_en": "Ordering and Speaking",
+      "title_my": "အမှတ်စဉ်တပ်ကာ ပြောကြမယ်",
+      "page": 44,
+      "videos": [
+        {
+          "video_id": 1,
+          "title_en": "Ordering and Speaking",
+          "embed_url": "https://www.youtube.com/watch?v=pLqE89kMftk&list=PLnYHM09EZqGZfDnKPW7Cq-VQB94DPr81-&index=16",
+          "duration": "00:03:07"
+        }
+      ],
+      "about": {
+        "description_en": "Organize thoughts and speak in order.",
+        "description_my": "အကြောင်းအရာတွေကို စဉ်လိုက် ပြောကြမယ်။"
+      }
+    },
+    {
+      "lesson_id": 17,
+      "title_en": "Computer",
+      "title_my": "ကွန်ပျူတာ",
+      "page": 46,
+      "videos": [
+        {
+          "video_id": 1,
+          "title_en": "Computer",
+          "embed_url": "https://www.youtube.com/watch?v=YL52v6oSQ6U&list=PLnYHM09EZqGZfDnKPW7Cq-VQB94DPr81-&index=17",
+          "duration": "00:04:11"
+        }
+      ],
+      "about": {
+        "description_en": "An introduction to computers and technology.",
+        "description_my": "ခေတ်မီနည်းပညာပစ္စည်းဖြစ်တဲ့ ကွန်ပျူတာအကြောင်း အခြေခံဗဟုသုတ လေ့လာမယ်။"
+      }
+    },
+    {
+      "lesson_id": 18,
+      "title_en": "Conjunctions",
+      "title_my": "စကားဆက်",
+      "page": 47,
+      "videos": [
+        {
+          "video_id": 1,
+          "title_en": "Conjunctions",
+          "embed_url": "https://www.youtube.com/watch?v=nNbOZTufiPk&list=PLnYHM09EZqGZfDnKPW7Cq-VQB94DPr81-&index=18",
+          "duration": "00:01:37"
+        }
+      ],
+      "about": {
+        "description_en": "Learn how to use connecting words in sentences.",
+        "description_my": "ဝါကျတွေကို ဆက်စပ်ပေးတဲ့ စကားဆက်စကားလုံးတွေ အသုံးပြုပုံကို လေ့လာမယ်။"
+      }
+    },
+    {
+      "lesson_id": 19,
+      "title_en": "Which is the Raw Egg?",
+      "title_my": "မည်သည်က ကြက်ဥစိမ်းဖြစ်သနည်း",
+      "page": 49,
+      "videos": [
+        {
+          "video_id": 1,
+          "title_en": "Which is the Raw Egg?",
+          "embed_url": "https://www.youtube.com/watch?v=MV2k4HjJrT8&list=PLnYHM09EZqGZfDnKPW7Cq-VQB94DPr81-&index=19",
+          "duration": "00:03:55"
+        }
+      ],
+      "about": {
+        "description_en": "A reading passage about identifying raw eggs.",
+        "description_my": "ကြက်ဥအစိမ်းနဲ့ အကျက်ကို ဘယ်လို ခွဲခြားမလဲဆိုတာ ဖတ်ပြီး သင်ကြမယ်။"
+      }
+    },
+    {
+      "lesson_id": 20,
+      "title_en": "Writing Completely",
+      "title_my": "အကြောင်းအရာကို ပြည့်ပြည့်စုံစုံရေးခြင်း",
+      "page": 54,
+      "videos": [
+        {
+          "video_id": 1,
+          "title_en": "Writing Completely",
+          "embed_url": "https://www.youtube.com/watch?v=M3__aTxbS4U&list=PLnYHM09EZqGZfDnKPW7Cq-VQB94DPr81-&index=20",
+          "duration": "00:03:19"
+        }
+      ],
+      "about": {
+        "description_en": "Practice writing detailed paragraphs.",
+        "description_my": "အကြောင်းအရာတစ်ခုကို ပြည့်ပြည့်စုံစုံနဲ့ သေသပ်စွာ ရေးသားတတ်အောင် လေ့ကျင့်မယ်။"
+      }
+    },
+    {
+      "lesson_id": 21,
+      "title_en": "Saya Kar Pyan",
+      "title_my": "ဆရာကာပြန် အာခေါင်လှံစူး",
+      "page": 56,
+      "videos": [
+        {
+          "video_id": 1,
+          "title_en": "Saya Kar Pyan",
+          "embed_url": "https://www.youtube.com/watch?v=-kWoyuCDJWY&list=PLnYHM09EZqGZfDnKPW7Cq-VQB94DPr81-&index=21",
+          "duration": "00:05:28"
+        }
+      ],
+      "about": {
+        "description_en": "A traditional idiom/story lesson.",
+        "description_my": "မှတ်သားဖွယ်ရာ ဆရာကာပြန် အာခေါင်လှံစူး ဆိုတဲ့ ပုံပြင်သို့မဟုတ် စကားပုံအကြောင်း လေ့လာမယ်။"
+      }
+    },
+    {
+      "lesson_id": 22,
+      "title_en": "Holiday Traveler",
+      "title_my": "ကျောင်းပိတ်ရက်ခရီးသည်",
+      "page": 59,
+      "videos": [
+        {
+          "video_id": 1,
+          "title_en": "Holiday Traveler",
+          "embed_url": "https://www.youtube.com/watch?v=6ISuvihANSI&list=PLnYHM09EZqGZfDnKPW7Cq-VQB94DPr81-&index=22",
+          "duration": "00:05:04"
+        }
+      ],
+      "about": {
+        "description_en": "A reading passage about traveling during holidays.",
+        "description_my": "ကျောင်းပိတ်ရက်မှာ ခရီးသွားခဲ့တဲ့ အတွေ့အကြ expériences။"
+      }
+    },
+    {
+      "lesson_id": 23,
+      "title_en": "Thadingyut Festival",
+      "title_my": "သီတင်းကျွတ်မီးထွန်းပွဲတော်",
+      "page": 60,
+      "videos": [
+        {
+          "video_id": 1,
+          "title_en": "Thadingyut Festival",
+          "embed_url": "https://www.youtube.com/watch?v=2PDqQyHRMMA&list=PLnYHM09EZqGZfDnKPW7Cq-VQB94DPr81-&index=23",
+          "duration": "00:04:54"
+        }
+      ],
+      "about": {
+        "description_en": "Learn about the famous Myanmar festival.",
+        "description_my": "မြန်မာတို့ရဲ့ ချစ်စရာ့ဓလေ့ သီတင်းကျွတ်မီးထွန်းပွဲတော်အကြောင်း လေ့လာမယ်။"
+      }
+    },
+    {
+      "lesson_id": 24,
+      "title_en": "Word Rearrangement",
+      "title_my": "စကားလုံးအတွဲလွှဲ",
+      "page": 64,
+      "videos": [
+        {
+          "video_id": 1,
+          "title_en": "Word Rearrangement",
+          "embed_url": "https://www.youtube.com/watch?v=mB6yPksf7Rk&list=PLnYHM09EZqGZfDnKPW7Cq-VQB94DPr81-&index=24",
+          "duration": "00:02:57"
+        }
+      ],
+      "about": {
+        "description_en": "Practice rearranging words to form correct sentences.", 
+        "description_my": "စကားလုံးတွေကို လိုက်နာအောင် စီပြီး ဝါကျသန့်စင်ရေးသားကြမယ်။"
+      }
+    },
+    {
+      "lesson_id": 25,
+      "title_en": "The Peacock Dance",
+      "title_my": "ကြက်ခြေချောင်အမိုးမောင်း",
+      "page": 66,
+      "videos": [
+        {
+          "video_id": 1,
+          "title_en": "The Peacock Dance",
+          "embed_url": "https://www.youtube.com/watch?v=GGq1R8R6Kf8&list=PLnYHM09EZqGZfDnKPW7Cq-VQB94DPr81-&index=25",
+          "duration": "00:03:33"
+        }
+      ],
+      "about": {
+        "description_en": "A poem about the peacock dance in Myanmar culture.",
+        "description_my": "မြန်မာ့ယဉ်ကျေးမှုအရ ကြက်ခြေချောင်အမိုးမောင်းအကြောင်း ကဗျာ သို့မဟုတ် ဖတ်စာပါ။"
+      }
+    },
+    {
+      "lesson_id": 26,
+      "title_en": "Weather Report",
+      "title_my": "မိုးလေဝသအစီရင်ခံစာ",
+      "page": 70,
+      "videos": [
+        {
+          "video_id": 1,
+          "title_en": "Weather Report",
+          "embed_url": "https://www.youtube.com/watch?v=ALCgfhbi1Mw&list=PLnYHM09EZqGZfDnKPW7Cq-VQB94DPr81-&index=26",
+          "duration": "00:04:05"
+        }
+      ],
+      "about": {
+        "description_en": "Learn to read and understand simple weather reports.",
+        "description_my": "မိုးလေဝသအစီရင်ခံစာများကို နားလည်နည်း လေ့ကျင့်မယ်။"
+      }
+    },
+    {
+      "lesson_id": 27,
+      "title_en": "Healthy Food",
+      "title_my": "ကျန်းမာရေးအတွက် အစားအသောက်",
+      "page": 72,
+      "videos": [
+        {
+          "video_id": 1,
+          "title_en": "Healthy Food",
+          "embed_url": "https://www.youtube.com/watch?v=sh5tceBMSW4&list=PLnYHM09EZqGZfDnKPW7Cq-VQB94DPr81-&index=27",
+          "duration": "00:04:50"
+        }
+      ],
+      "about": {
+        "description_en": "Learn about nutritious and healthy foods.",
+        "description_my": "ကျန်းမာရေးအတွက် အစားအသောက်၊ အာဟာရပြည့်ဝမှုအကြောင်း လေ့လာမယ်။"
+      }
+    },
+    {
+      "lesson_id": 28,
+      "title_en": "Planting a Tree",
+      "title_my": "သစ်ပင်စိုက်ခြင်း",
+      "page": 76,
+      "videos": [
+        {
+          "video_id": 1,
+          "title_en": "Planting a Tree",
+          "embed_url": "https://www.youtube.com/watch?v=ofufRb_FIEA&list=PLnYHM09EZqGZfDnKPW7Cq-VQB94DPr81-&index=28",
+          "duration": "00:03:47"
+        }
+      ],
+      "about": {
+        "description_en": "Learn the steps and importance of planting trees.",
+        "description_my": "သစ်ပင်စိုက်ခြင်းနဲ့ သစ်ပင်စိုက်ခြင်း၏ အကျိုးကျေးဇူးကို လေ့လာမယ်။"
+      }
+    },
+    {
+      "lesson_id": 29,
+      "title_en": "The Clever Rabbit",
+      "title_my": "အသိဉာဏ်ရှိသော မြင်းတောင်",
+      "page": 80,
+      "videos": [
+        {
+          "video_id": 1,
+          "title_en": "The Clever Rabbit",
+          "embed_url": "https://www.youtube.com/watch?v=5mVyMktOXtg&list=PLnYHM09EZqGZfDnKPW7Cq-VQB94DPr81-&index=29",
+          "duration": "00:05:11"
+        }
+      ],
+      "about": {
+        "description_en": "A story about a clever rabbit who outsmarts others.",
+        "description_my": "အခြားတစ်ဦးတို့ကို လွှတ်ပစ်နိုင်သည့် အသိဉာဏ်ရှိ မြင်းတောင် အကြောင်း ပုံပြင်။"
+      }
+    },
+    {
+      "lesson_id": 30,
+      "title_en": "Environmental Protection",
+      "title_my": "ပတ်ဝန်းကျင်ကာကွယ်ခြင်း",
+      "page": 84,
+      "videos": [
+        {
+          "video_id": 1,
+          "title_en": "Environmental Protection",
+          "embed_url": "https://www.youtube.com/watch?v=_fZRPhFTW6E&list=PLnYHM09EZqGZfDnKPW7Cq-VQB94DPr81-&index=30",
+          "duration": "00:04:58"
+        }
+      ],
+      "about": {
+        "description_en": "Learn ways to protect the environment.",
+        "description_my": "ပတ်ဝန်းကျင်ကို ကာကွယ်စောင့်ရှောက်နည်း လေ့လာမယ်။"
+      }
+    },
+    {
+      "lesson_id": 31,
+      "title_en": "Famous Myanmar People",
+      "title_my": "ထင်ရှားတဲ့ မြန်မာလူကြီးများ",
+      "page": 88,
+      "videos": [
+        {
+          "video_id": 1,
+          "title_en": "Famous Myanmar People",
+          "embed_url": "https://www.youtube.com/watch?v=jcoC2stIxLc&list=PLnYHM09EZqGZfDnKPW7Cq-VQB94DPr81-&index=31",
+          "duration": "00:05:14"
+        }
+      ],
+      "about": {
+        "description_en": "Read about famous people in Myanmar's history.",
+        "description_my": "မြန်မာသမိုင်းတွင် ထင်ရှားတဲ့ လူကြီးများအကြောင်း ဖတ်ရှုမယ်။"
+      }
+    },
+    {
+      "lesson_id": 32,
+      "title_en": "Creative Writing",
+      "title_my": "ဖန်တီးမှုစွမ်းရည် စာရေးခြင်း",
+      "page": 92,
+      "videos": [
+        {
+          "video_id": 1,
+          "title_en": "Creative Writing",
+          "embed_url": "https://www.youtube.com/watch?v=Bbn4DrDAxCo&list=PLnYHM09EZqGZfDnKPW7Cq-VQB94DPr81-&index=32",
+          "duration": "00:04:44"
+        }
+      ],
+      "about": {
+        "description_en": "Practice writing creatively using prompts.",
+        "description_my": "ပံ့ပိုးစာကြောင်းများကို အသုံးပြုပြီး ဖန်တီးမှုစွမ်းရည်ရှိစွာ စာရေးသားမယ်။"
+      }
+    },
+    {
+      "lesson_id": 33,
+      "title_en": "Nature Walk",
+      "title_my": "သဘာဝလမ်းလျှောက်",
+      "page": 95,
+      "videos": [
+        {
+          "video_id": 1,
+          "title_en": "Nature Walk",
+          "embed_url": "https://www.youtube.com/watch?v=mzMCXeHPBnI&list=PLnYHM09EZqGZfDnKPW7Cq-VQB94DPr81-&index=33",
+          "duration": "00:03:38"
+        }
+      ],
+      "about": {
+        "description_en": "Observe nature and write about your findings.",
+        "description_my": "သဘာဝကို စူးစမ်းပြီး ကိုယ်တွေ့မြင်တွေ့ကြုံချက်တွေကို ရေးသားမယ်။"
+      }
+    },
+    {
+      "lesson_id": 34,
+      "title_en": "Learning About Birds",
+      "title_my": "ငှက်များအကြောင်း လေ့လာခြင်း",
+      "page": 98,
+      "videos": [
+        {
+          "video_id": 1,
+          "title_en": "Learning About Birds",
+          "embed_url": "https://www.youtube.com/watch?v=82GlM4H_IxI&list=PLnYHM09EZqGZfDnKPW7Cq-VQB94DPr81-&index=34",
+          "duration": "00:05:01"
+        }
+      ],
+      "about": {
+        "description_en": "Study different birds and their habitats.",
+        "description_my": "အမျိုးမျိုးသော ငှက်များနဲ့ ၎င်းတို့နေရာအကြောင်း လေ့လာမယ်။"
+      }
+    },
+    {
+      "lesson_id": 35,
+      "title_en": "Festivals Around Myanmar",
+      "title_my": "မြန်မာနိုင်ငံပေါင်းစုံရှိ ပွဲတော်များ",
+      "page": 102,
+      "videos": [
+        {
+          "video_id": 1,
+          "title_en": "Festivals Around Myanmar",
+          "embed_url": "https://www.youtube.com/watch?v=ttt2wqqXz8E&list=PLnYHM09EZqGZfDnKPW7Cq-VQB94DPr81-&index=35",
+          "duration": "00:04:50"
+        }
+      ],
+      "about": {
+        "description_en": "Learn about cultural festivals celebrated across Myanmar.",
+        "description_my": "မြန်မာနိုင်ငံပေါင်းစုံတွင် ကျင်းပသော ယဉ်ကျေးမှုပွဲတော်များအကြောင်း လေ့လာမယ်။"
+      }
+    },
+    {
+      "lesson_id": 36,
+      "title_en": "Review Lesson 2",
+      "title_my": "ပြန်လှန်သင်ကြားခြင်း (၂)",
+      "page": 106,
+      "videos": [
+        {
+          "video_id": 1,
+          "title_en": "Review Lesson 2",
+          "embed_url": "https://www.youtube.com/watch?v=TURMfbYmJbg&list=PLnYHM09EZqGZfDnKPW7Cq-VQB94DPr81-&index=36",
+          "duration": "00:06:30"
+        }
+      ],
+      "about": {
+        "description_en": "Review all lessons learned in this book.",
+        "description_my": "ဒီစာအုပ်အတွင်း သင်ကြားပြီးသည့် သင်ခန်းစာအားလုံးကို ပြန်လည်လေ့လာမယ်။"
+      }
+    }
+  ]
+}
